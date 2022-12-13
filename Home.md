@@ -1,4 +1,4 @@
 Welcome to the myWebsite wiki!
--Things to do
--Things to fix
--Things to config
+1. -Things to do
+1. -Things to fix
+1. -Things to config
